@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<h1>📊 Task Dashboard</h1>
+<a href="index.html" style="position: absolute; top: 20px; right: 20px; text-decoration: none; color: #667eea; font-weight: 600; transition: all 0.3s; padding: 8px 12px; border-radius: 8px;">🚪 Logout</a>
+
+<div class="container">
+
+    <div class="task-box">
+        <h3>✓ Tasks</h3>
+        <p><a href="add_task.html" style="text-decoration: none; color: #667eea; font-weight: 600; transition: color 0.3s; font-size: 14px;">➕ Add New Task</a></p>
+        <ul id="taskList"></ul>
+    </div>
+
+    <div class="assignment-box">
+        <h3>📋 Assignments</h3>
+        <ul id="assignmentList"></ul>
+    </div>
+
+    <div class="employee-box">
+        <h3>👥 Team Members</h3>
+        <p><a href="add_employee.html" style="text-decoration: none; color: #667eea; font-weight: 600; transition: color 0.3s; font-size: 14px;">➕ Add Employee</a></p>
+        <ul id="employeeList"></ul>
+    </div>
+
+    <div class="employee-box">
+        <h3>⚙️ Remove Employee</h3>
+        <select id="removeEmployeeSelect" style="width: 100%; padding: 12px; margin: 15px 0; border: 2px solid #e0e0e0; border-radius: 8px; transition: all 0.3s; font-size: 15px; color: #333; background-color: #f9f9f9; cursor: pointer;">
+            <option value="">Select employee to remove</option>
+        </select>
+        <button onclick="removeEmployee()" style="background: linear-gradient(135deg, #dc3545 0%, #e74c3c 100%); margin-top: 0; width: 100%;">🗑️ Remove Employee</button>
+        <div id="employeeMessage" style="margin-top: 15px; display: none; padding: 12px 15px; border-radius: 8px;"></div>
+    </div>
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

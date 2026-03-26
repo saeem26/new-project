@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Add Task</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<h1>➕ Add New Task</h1>
+<a href="dashboard.html" style="position: absolute; top: 20px; right: 20px; text-decoration: none; color: #667eea; font-weight: 600; transition: all 0.3s; padding: 8px 12px; border-radius: 8px;">← Dashboard</a>
+
+<div class="container">
+
+    <div class="task-box">
+        <h3>📝 Create Task</h3>
+        <form id="addTaskForm">
+            <div style="margin-bottom: 20px;">
+                <label style="display: block; margin-bottom: 8px; color: #333; font-weight: 600; font-size: 14px;">Task Description</label>
+                <input type="text" id="taskDescription" placeholder="What needs to be done?" required>
+            </div>
+            <div style="margin-bottom: 20px;">
+                <label style="display: block; margin-bottom: 8px; color: #333; font-weight: 600; font-size: 14px;">Assign to Employee</label>
+                <input type="text" id="employeeName" placeholder="Start typing employee name..." list="employees" required>
+                <datalist id="employees">
+                </datalist>
+            </div>
+            <button type="submit" style="width: 100%; margin-top: 0;">✓ Add Task</button>
+        </form>
+        <div id="message" style="margin-top: 15px; display: none; padding: 12px 15px; border-radius: 8px;"></div>
+        <p style="margin-top: 25px; text-align: center;"><a href="dashboard.html" style="text-decoration: none; color: #667eea; font-weight: 600; transition: color 0.3s; font-size: 14px;">📊 View Dashboard</a></p>
+    </div>
+
+    <div class="employee-box">
+        <h3>👥 Employee Status</h3>
+        <ul id="employeeAvailabilityList"></ul>
+    </div>
+
+</div>
+
+<script src="add_task.js"></script>
+</body>
+</html>
